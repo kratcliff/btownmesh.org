@@ -43,7 +43,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="index_files/libs/bootstrap/bootstrap-943e08653f4bd8ac7ab9292bfc489267.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 
 
-<link rel="stylesheet" href="/assets/css/styles.css">
+<link rel="stylesheet" href="assets/css/styles.css">
 </head>
 
 <body class="fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
@@ -55,15 +55,16 @@ ul.task-list li input[type="checkbox"] {
 
 
 
-<section id="bloomington-mesh" class="level1" style="text-align: center; color: #990000;">
+<section id="bloomington-mesh" class="level1">
 <h1>Bloomington Mesh</h1>
-<p><em>Locals meshing together in Bloomington, IN.</em></p>
+<em>Locals meshing together in Bloomington, IN.</em>
+<hr>
 </section>
 <section id="welcome" class="level1">
 <h1>Welcome!</h1>
 <p>If you live near Bloomington Indiana and want to join a local mesh network, we would love to have you! We mostly run <a href="https://meshcore.io/">Meshcore</a> firmware, but a couple of us still run <a href="https://meshtastic.org/">Meshtastic</a> either alongside or instead.</p>
 </section>
-<section id="join-the-community" class="level1">
+<section id="join-community" class="level1">
 <h1>Join the Community</h1>
 <p>We have primarily organized on Signal, a secure and privacy-respecting messaging app. Join our <button id="signal-modal-trigger" class="signal-modal-trigger" type="button">Signal group</button>. Additionally, you can find us on the <a href="https://discord.gg/RAnPvDsxPJ">Indiana Mesh Discord</a>.</p>
 <div id="signal-modal" class="signal-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="signal-modal-title">
@@ -71,7 +72,7 @@ ul.task-list li input[type="checkbox"] {
 <button id="signal-modal-close" class="signal-modal-close" type="button" aria-label="Close">
 ×
 </button>
-<h2 id="signal-modal-title" class="anchored" data-anchor-id="join-the-community">
+<h2 id="signal-modal-title" class="anchored" data-anchor-id="join-community">
 Complete the challenge to join
 </h2>
 <p>
@@ -80,7 +81,7 @@ We use an anti-bot check before revealing the Signal invite link.
 <div id="signal-turnstile" class="signal-turnstile">
 
 </div>
-<a id="signal-link" class="signal-link" href="#" aria-disabled="true" tabindex="-1">Join the Bloomington Mesh Signal group</a>
+<p><a id="signal-link" class="signal-link" href="#" aria-disabled="true" tabindex="-1">Join the Bloomington Mesh Signal group</a></p>
 </div>
 </div>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?onload=turnstileOnLoad" async="" defer=""></script>
@@ -137,7 +138,6 @@ We use an anti-bot check before revealing the Signal invite link.
         renderTurnstile();
       }
     }
-
     function closeModal() {
       modal.classList.remove("is-open");
       modal.setAttribute("aria-hidden", "true");
@@ -178,11 +178,11 @@ We use an anti-bot check before revealing the Signal invite link.
 <li>Proper antenna for your device (the stock antennas that come with the devices are often not ideal, so consider upgrading to a better antenna for improved range and performance)</li>
 <li>A smartphone or computer with a USB A port and a Chrome-based browser to configure the device and communicate with other users</li>
 </ul>
-<p>An alternative but similar mesh networking project is <a href="https://meshtastic.org/">Meshtastic</a> which uses similar hardware the firmware acts differently. While the area primarily uses Meshcore, Meshtastic users are also welcome. All meshers are welcome!</p>
+<p>An alternative but similar mesh networking project is <a href="https://meshtastic.org/">Meshtastic</a> which runs on some of the same radios. Meshtastic and MeshCore are incompatible and cannot not exchange messages directly over the air. If you are still deciding between firmwares, use what the people you want to reach are running. While the area primarily uses Meshcore, there is no harm in using one or both! All meshers are welcome!</p>
 </section>
 <section id="help-wanted" class="level1">
 <h1>Help Wanted</h1>
-<p>Our community is just getting started, and everyone is welcome to contribute!</p>
+<p>Our community is just getting started, and everyone is welcome to contribute! If you would like to contribute to this repo, please join the Signal chat <a href="#join-community">(above)</a> then submit a pull request.</p>
 <p>Currently, the downtown and campus area has pretty good coverage with Meshcore nodes, but the surrounding area is lacking coverage. We welcome anyone who wants to help expand the network. <strong>We especially need places to put repeaters. If you own a site that could host one, please let us know!</strong></p>
 <section id="site" class="level2">
 <h2 class="anchored" data-anchor-id="site">Site</h2>
